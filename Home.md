@@ -5,11 +5,19 @@ Provide an opportunity to run **own WEB** (_and not only WEB_) **project** witho
 ## Goal
 Run any complexity, any performance infrastructure with any customized software, anywhere for anyone at an affordable cost.
 ***
-
 Decentralized Cloud Consumers - users of the network, which are creating the Tasks for the TENETA network and pay for this task via decentralized cloud coins.
 
 This service provides an opportunity to create the Task and post it into the TENETA.
 Task - an entity that describes the work that should be done on the provider’s side.
+
+Decentralized Cloud Consumer (DCC) should have a key pair:
+- Public key
+- Private key
+
+A Public key is a Wallet address of the DCC.
+A Private key - is the key to the wallet. Any write operation with the wallet is the transaction and can be done with a Private key only.
+
+A Private key is used to sign the acts of DCC. A Public key is used to verify the signature. It's needed to verify the owner of the act.
 
 ***
 
