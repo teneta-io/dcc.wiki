@@ -29,7 +29,7 @@ States of the task:
 4. Finished
 
 ***
-## Task roadmap
+## Task roadmap:
 ### New task
 ```
 Hash of task: {
