@@ -1,8 +1,8 @@
 # Decentralized Cloud Consumer
 ## Mission
-### Provide an opportunity to run **own WEB** (_and not only WEB_) **project** without any centralized restriction, such as censorship, government regulation, etc. 
+Provide an opportunity to run **own WEB** (_and not only WEB_) **project** without any centralized restriction, such as censorship, government regulation, etc. 
 ## Goal
-### Run any complexity, any performance infrastructure with any customized software, anywhere for anyone at an affordable cost.
+Run any complexity, any performance infrastructure with any customized software, anywhere for anyone at an affordable cost.
 ***
 
 Decentralized Cloud Consumers - users of the network, which are creating the Tasks for the TENETA network and pay for this task via decentralized cloud coins.
