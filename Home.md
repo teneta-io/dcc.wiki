@@ -129,7 +129,7 @@ Hash of task: {
     Decentralized Cloud Provider signature
   },
   Finished : {
-    Reason : Rent Budget | VM shut down
+    Reason : Rent Budget ended | VM shut down itself
     Time stamp,
     Decentralized Cloud Provider signature
   }
