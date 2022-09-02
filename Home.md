@@ -22,8 +22,8 @@ Hash of task: {
   Virtual Machine Image IPFS-CID,
   Rent payment coins/hour,
   Rent budget coins,
-  Created at timestamp,
-  Expired at timestamp,
+  Created at Timestamp,
+  Expired at Timestamp,
   Requirements: {
     CPU requirements,
     RAM requirements,
@@ -38,3 +38,64 @@ Hash of task: {
   Decentralized Cloud Consumer signature
 }
 ```
+### Initialized task
+```
+Hash of task: {
+  Virtual Machine Image IPFS-CID,
+  Rent payment coins/hour,
+  Rent budget coins,
+  Created at Timestamp,
+  Expired at Timestamp,
+  Requirements: {
+    CPU requirements,
+    RAM requirements,
+    Storage requirements,
+    Network requirements,
+    GPU requirements,
+    Cloud-init script: {
+      Type: body|link,
+      Value
+    }
+  },
+  Decentralized Cloud Consumer signature,
+  Decentralized Cloud Provider : {
+	      Decentralized Cloud Provider public key,
+	      Timestamp,
+	      Decentralized Cloud Provider signature
+      }
+}
+```
+
+### Running task
+```
+Hash of task: {
+  Virtual Machine Image IPFS-CID,
+  Rent payment coins/hour,
+  Rent budget coins,
+  Created at Timestamp,
+  Expired at Timestamp,
+  Requirements: {
+    CPU requirements,
+    RAM requirements,
+    Storage requirements,
+    Network requirements,
+    GPU requirements,
+    Cloud-init script: {
+      Type: body|link,
+      Value
+    }
+  },
+  Decentralized Cloud Consumer signature,
+  Decentralized Cloud Provider : {
+	      Decentralized Cloud Provider public key,
+	      Timestamp,
+	      Decentralized Cloud Provider signature
+      },
+  Health Check service : {
+    Health Checker service Public key,
+    Timestamp,
+    Decentralized Cloud Provider signature
+  }
+}
+```
+
