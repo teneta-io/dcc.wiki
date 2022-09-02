@@ -73,10 +73,10 @@ Hash of task: {
   },
   Decentralized Cloud Consumer signature,
   Decentralized Cloud Provider : {
-	      Decentralized Cloud Provider public key,
-	      Timestamp,
-	      Decentralized Cloud Provider signature
-      }
+    Decentralized Cloud Provider public key,
+    Timestamp,
+    Decentralized Cloud Provider signature
+  }
 }
 ```
 
@@ -101,10 +101,10 @@ Hash of task: {
   },
   Decentralized Cloud Consumer signature,
   Decentralized Cloud Provider : {
-	      Decentralized Cloud Provider public key,
-	      Timestamp,
-	      Decentralized Cloud Provider signature
-      },
+    Decentralized Cloud Provider public key,
+    Timestamp,
+    Decentralized Cloud Provider signature
+  },
   Health Check service : {
     Health Checker service Public key,
     Timestamp,
@@ -133,10 +133,10 @@ Hash of task: {
   },
   Decentralized Cloud Consumer signature,
   Decentralized Cloud Provider : {
-	      Decentralized Cloud Provider public key,
-	      Timestamp,
-	      Decentralized Cloud Provider signature
-      },
+    Decentralized Cloud Provider public key,
+    Timestamp,
+    Decentralized Cloud Provider signature
+  },
   Health Check service : {
     Health Checker service Public key,
     Timestamp,
