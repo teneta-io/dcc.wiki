@@ -12,14 +12,14 @@ Task - an entity that describes the work that should be done on the provider’s
 
 ***
 
-State of the task:
+States of the task:
 1. New
 2. Initialized
 3. Running
 4. Finished
 
 ***
-
+## Task roadmap
 ### New task
 ```
 Hash of task: {
