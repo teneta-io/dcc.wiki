@@ -8,17 +8,17 @@ Run any complexity, any performance infrastructure with any customized software,
 ## Decentralized Cloud Consumers (DCC)
 Decentralized Cloud Consumers (DCC) - users of the network, which are creating the Tasks for the TENETA network and pay for this task via decentralized cloud coins.
 
-DCC service provides an opportunity to create the Task and post it into the TENETA.
+[DCC](https://github.com/teneta-io/dcc/wiki#decentralized-cloud-consumers-dcc) service provides an opportunity to create the Task and post it into the TENETA.
 Task - an entity that describes the work that should be done on the provider’s side.
 
 Decentralized Cloud Consumer should have a key pair:
 - Public key
 - Private key
 
-A Public key is a Wallet address of the DCC.
+A Public key is a Wallet address of the [DCC](https://github.com/teneta-io/dcc/wiki#decentralized-cloud-consumers-dcc).
 A Private key - is the key to the wallet. Any write operation with the wallet is the transaction and can be done with a Private key only.
 
-A Private key is used to sign the acts of DCC. A Public key is used to verify the signature. It's needed to verify the owner of the act.
+A Private key is used to sign the acts of [DCC](https://github.com/teneta-io/dcc/wiki#decentralized-cloud-consumers-dcc). A Public key is used to verify the signature. It's needed to verify the owner of the act.
 
 ***
 
