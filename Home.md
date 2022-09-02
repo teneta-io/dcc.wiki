@@ -22,7 +22,7 @@ A Private key is used to sign the acts of [DCC](https://github.com/teneta-io/dcc
 
 ***
 
-States of the task:
+States of the Task:
 1. New
 2. Initialized
 3. Running
