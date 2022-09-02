@@ -1,6 +1,8 @@
 # Decentralized Cloud Consumer
 ## Mission
+To decentralize Cloud Computing.
 Provide an opportunity to run **own WEB** (_and not only WEB_) **project** without any centralized restriction, such as censorship, government regulation, etc. 
+Move the entire Internet to "Stage 3" (Web3).
 ## Goal
 Run any complexity, any performance infrastructure with any customized software, anywhere for anyone at an affordable cost.
 ***
