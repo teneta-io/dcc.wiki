@@ -98,4 +98,40 @@ Hash of task: {
   }
 }
 ```
-
+### Finished task
+```
+Hash of task: {
+  Virtual Machine Image IPFS-CID,
+  Rent payment coins/hour,
+  Rent budget coins,
+  Created at Timestamp,
+  Expired at Timestamp,
+  Requirements: {
+    CPU requirements,
+    RAM requirements,
+    Storage requirements,
+    Network requirements,
+    GPU requirements,
+    Cloud-init script: {
+      Type: body|link,
+      Value
+    }
+  },
+  Decentralized Cloud Consumer signature,
+  Decentralized Cloud Provider : {
+	      Decentralized Cloud Provider public key,
+	      Timestamp,
+	      Decentralized Cloud Provider signature
+      },
+  Health Check service : {
+    Health Checker service Public key,
+    Timestamp,
+    Decentralized Cloud Provider signature
+  },
+  Finished : {
+    Reason : Rent Budget | VM shut down
+    Time stamp,
+    Decentralized Cloud Provider signature
+  }
+}
+```
